@@ -1,0 +1,2 @@
+Relatório técnico Casago - Português
+Correções aplicadas: Autocomplete, Datas, CEP, Publicação, Galeria
